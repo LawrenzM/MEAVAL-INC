@@ -12,7 +12,7 @@ ESP32 Arduino device (Bluetooth provisioning + Wi-Fi telemetry) ──→ Supaba
 
 ## Run locally
 
-- Web: open `web/index.html`, or deploy the `web/` directory to Vercel. Copy `web/config.example.js` to `web/config.js` and add only your Supabase URL and **anon** key.
+- Web: run `python app.py`, then open <http://localhost:8000>. You can also deploy the `web/` directory to Vercel. Copy `web/config.example.js` to `web/config.js` and add only your Supabase URL and **anon** key.
 - Mobile: `cd mobile && flutter pub get && flutter run`. Configure Firebase with FlutterFire (`flutterfire configure`), which creates the platform Firebase configuration files. The repository intentionally does not contain any project credentials.
 - ESP32: open `firmware/petmate_esp32/petmate_esp32.ino` in Arduino IDE, install **ArduinoJson**, select an ESP32 board, then replace the three placeholder constants. The mobile app transmits Wi-Fi credentials through Bluetooth; the feeder publishes water/food readings over Wi-Fi every minute.
 
